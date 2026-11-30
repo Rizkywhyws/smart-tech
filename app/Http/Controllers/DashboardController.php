@@ -15,7 +15,7 @@ class DashboardController extends Controller
 
         return match ($user->role) {
             'admin' => redirect()->route('admin.dashboard'),
-            'guru' => Inertia::render('Teacher/Dashboard', [
+            'guru' => Inertia::render('Teacher/DashboardTeacher', [
                 'user' => $this->userProps($user),
             ]),
             default => Inertia::render('Student/DashboardStudent', [

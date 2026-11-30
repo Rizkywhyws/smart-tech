@@ -1,8 +1,82 @@
 @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block");
 @import "tailwindcss";
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 @custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-gradient-start: #1d4ed8;
+    --color-gradient-end: #0369a1;
+    --color-light-on-primary: #ffffff;
+
+    --radius-st-sm: 6px;
+    --radius-st-md: 12px;
+    --radius-st-lg: 16px;
+    --radius-st-xl: 24px;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section: 64px;
+    --spacing-page-margin: 24px;
+
+    --font-headline: "Plus Jakarta Sans", "Poppins", ui-sans-serif, sans-serif;
+    --font-title: "Poppins", ui-sans-serif, sans-serif;
+    --font-body: "Poppins", ui-sans-serif, sans-serif;
+    --font-label: "Poppins", ui-sans-serif, sans-serif;
+    --font-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+    --text-display-lg: 48px;
+    --text-display-lg--line-height: 56px;
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 44px;
+    --text-headline-lg--font-weight: 700;
+    --text-headline-md: 28px;
+    --text-headline-md--line-height: 36px;
+    --text-headline-md--font-weight: 700;
+    --text-headline-sm: 22px;
+    --text-headline-sm--line-height: 28px;
+    --text-headline-sm--font-weight: 700;
+    --text-title-lg: 20px;
+    --text-title-lg--line-height: 28px;
+    --text-title-lg--font-weight: 600;
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--font-weight: 600;
+    --text-body-lg: 18px;
+    --text-body-lg--line-height: 28px;
+    --text-body-md: 15px;
+    --text-body-md--line-height: 24px;
+    --text-body-sm: 13px;
+    --text-body-sm--line-height: 20px;
+    --text-label-lg: 15px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--font-weight: 600;
+    --text-label-md: 13px;
+    --text-label-md--line-height: 18px;
+    --text-label-md--font-weight: 600;
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--font-weight: 600;
+    --text-mono-md: 14px;
+    --text-mono-md--line-height: 20px;
+    --text-mono-md--font-weight: 500;
+}
+
+.material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+}
 
 :root {
     --st-surface-lowest: #ffffff;

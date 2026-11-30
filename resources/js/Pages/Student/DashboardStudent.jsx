@@ -172,9 +172,9 @@ export default function Dashboard({ user = {} }) {
 
     return (
         <>
-            <Head title="Beranda: SmartTech" />
+            <Head title="Dashboard: SmartTech" />
 
-            <StudentLayout title="Beranda">
+            <StudentLayout title="Dashboard">
                 <div className="flex flex-col gap-8">
                     <header className="flex flex-col gap-4 motion-safe:animate-rise">
                         <div>

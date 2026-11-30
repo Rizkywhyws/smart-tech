@@ -17,7 +17,7 @@ import useTheme from "../hooks/useTheme";
 import { todayLabel } from "../lib/Student";
 
 const NAV = [
-    { href: "/dashboard", label: "Beranda", icon: Home },
+    { href: "/dashboard", label: "Dashboard", icon: Home },
     { href: "/siswa/jadwal", label: "Jadwal Pelajaran", icon: CalendarDays },
     { href: "/siswa/tugas", label: "Tugas dan Ujian", icon: ClipboardList },
     { href: "/siswa/nilai", label: "Nilai dan Presensi", icon: BarChart3 },

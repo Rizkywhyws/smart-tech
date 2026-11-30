@@ -98,7 +98,6 @@ export const ANNOUNCEMENTS = [
     { title: "Pendaftaran ekstrakurikuler semester genap dibuka", from: "Pembina OSIS", ago: "1 minggu lalu", tag: "Info" },
 ];
 
-/* ------------------------------ helpers ------------------------------ */
 
 export const toMin = (hhmm) => {
     const [h, m] = hhmm.split(":").map(Number);
